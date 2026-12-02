@@ -1,0 +1,16 @@
+.about {
+    padding: 3rem 5%;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  
+  .about h2 {
+    color: #0b5e3b;
+    margin-bottom: 1rem;
+  }
+  
+  .about p {
+    color: #444444;
+    line-height: 1.6;
+  }
